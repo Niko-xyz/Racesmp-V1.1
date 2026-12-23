@@ -1,0 +1,195 @@
+# chance = percent (up to 2 decimals). All chances must total exactly 100.
+# cooldown and duration are seconds. power = ability damage or blink distance.
+# movement_speed and attack_damage are fractions (0.1 = +10%); other attributes are flat amounts.
+activation:
+  sneak-swap-hands: true          # Shift + F activates ability 3 (requires Core Level III)
+  item: true                      # Right-click activates ability 1; Shift + right-click activates ability 2
+  item-material: KNOWLEDGE_BOOK  # Material used for each named Race Core
+# Core levels are stored per player. Craft a Core Upgrader with 1 Totem, 1 Netherite Upgrade
+# Smithing Template and 4 Netherite Ingots, then right-click it while your Race Core is in inventory.
+rebirth-cooldown: 1800            # Phoenix survival passive
+spider-fast-blocks: [STONE, COBBLESTONE, DEEPSLATE, COBBLED_DEEPSLATE, STONE_BRICKS, MOSS_BLOCK]
+races:
+  wolf:
+    name: Wolf
+    color: "#9E9E9E"
+    icon: BONE
+    rarity: common
+    chance: 17.5
+    cooldown: 40
+    duration: 10
+    attributes: {movement_speed: 0.15}
+    description: "Hunter and tracker"
+    active: "Hunt: points to the nearest player and gives Speed II"
+    passives: ["15% faster movement", "+25% damage to targets below half health"]
+    weakness: "Deals 15% less damage in bright light"
+  slime:
+    name: Slime
+    color: "#7ED957"
+    icon: SLIME_BALL
+    rarity: common
+    chance: 17.5
+    cooldown: 25
+    duration: 8
+    attributes: {jump_strength: 0.15, fall_damage_multiplier: -0.6, attack_damage: -0.2}
+    description: "Bouncy survivor"
+    active: "Bounce: launch up and bounce instead of taking fall damage"
+    passives: ["Higher jumps and softer landings", "Slowly regenerates"]
+    weakness: "20% weaker attacks"
+  gecko:
+    name: Gecko
+    color: "#2E8B57"
+    icon: LIME_DYE
+    rarity: uncommon
+    chance: 8.34
+    cooldown: 45
+    duration: 8
+    attributes: {max_health: -4, fall_damage_multiplier: -0.5}
+    description: "Agile climber"
+    active: "Camouflage: invisible until you attack"
+    passives: ["Hold jump against a wall to climb", "Half fall damage"]
+    weakness: "2 fewer hearts"
+  spider:
+    name: Spider
+    color: "#8B0000"
+    icon: SPIDER_EYE
+    rarity: uncommon
+    chance: 8.33
+    cooldown: 25
+    duration: 10
+    attributes: {max_health: -4}
+    description: "Climber and trapper"
+    active: "Web trap: a web that holds anything inside"
+    passives: ["Hold jump against a wall to climb", "Faster on stone and moss"]
+    weakness: "2 fewer hearts"
+  moth:
+    name: Moth
+    color: "#D7CCA3"
+    icon: FEATHER
+    rarity: uncommon
+    chance: 8.33
+    cooldown: 30
+    duration: 6
+    attributes: {fall_damage_multiplier: -0.7, attack_damage: -0.15}
+    description: "Night flier"
+    active: "Take wing: rise, then glide down"
+    passives: ["Night vision at night", "70% less fall damage"]
+    weakness: "15% weaker attacks"
+  shark:
+    name: Shark
+    color: "#2F80ED"
+    icon: PRISMARINE_SHARD
+    rarity: rare
+    chance: 6
+    cooldown: 30
+    duration: 8
+    attributes: {water_movement_efficiency: 0.6}
+    description: "Underwater hunter"
+    active: "Surge: lunge forward with Strength"
+    passives: ["Breathes and moves fast underwater", "+30% damage in water"]
+    weakness: "Slower out of water"
+  golem:
+    name: Golem
+    color: "#C0804D"
+    icon: IRON_BLOCK
+    rarity: rare
+    chance: 6
+    cooldown: 30
+    duration: 0
+    power: 7
+    attributes: {max_health: 8, knockback_resistance: 0.6, movement_speed: -0.15}
+    description: "Living fortress"
+    active: "Ground slam: damage and launch nearby enemies"
+    passives: ["4 extra hearts", "Hard to knock back"]
+    weakness: "15% slower"
+  siren:
+    name: Siren
+    color: "#1ABC9C"
+    icon: NAUTILUS_SHELL
+    rarity: rare
+    chance: 6
+    cooldown: 40
+    duration: 6
+    power: 5
+    description: "Voice of the deep"
+    active: "Shriek: hurts, slows and reveals nearby enemies"
+    passives: ["Breathes underwater", "Dolphin's Grace in water"]
+    weakness: "Weaker attacks and shriek when dry"
+  vampire:
+    name: Vampire
+    color: "#B00020"
+    icon: REDSTONE
+    rarity: epic
+    chance: 4
+    cooldown: 60
+    duration: 8
+    description: "Night predator"
+    active: "Blood frenzy: speed and lifesteal, even by day"
+    passives: ["Lifesteal at night", "Speed and night vision at night"]
+    weakness: "Weakness in daylight under open sky"
+  kitsune:
+    name: Kitsune
+    color: "#FF8C00"
+    icon: SWEET_BERRIES
+    rarity: epic
+    chance: 4
+    cooldown: 35
+    duration: 5
+    power: 8
+    attributes: {max_health: -4, movement_speed: 0.1}
+    description: "Trickster fox"
+    active: "Trick: leave a decoy, blink away and confuse those nearby"
+    passives: ["10% faster", "15% chance to dodge projectiles"]
+    weakness: "2 fewer hearts"
+  phantom:
+    name: Phantom
+    color: "#6C63FF"
+    icon: PHANTOM_MEMBRANE
+    rarity: epic
+    chance: 4
+    cooldown: 35
+    duration: 5
+    attributes: {max_health: -4, safe_fall_distance: 5}
+    description: "Silent drifter"
+    active: "Vanish: dash and turn invisible"
+    passives: ["Sneak while falling to float", "Safer landings"]
+    weakness: "2 fewer hearts"
+  enderman:
+    name: Enderman
+    color: "#A020F0"
+    icon: ENDER_PEARL
+    rarity: legendary
+    chance: 3.5
+    cooldown: 20
+    duration: 0
+    power: 12
+    attributes: {fall_damage_multiplier: -0.5, step_height: 0.5}
+    description: "Walker between places"
+    active: "Blink: teleport where you look"
+    passives: ["Half fall damage", "Walks up full blocks"]
+    weakness: "Water and rain hurt"
+  phoenix:
+    name: Phoenix
+    color: "#FF4500"
+    icon: BLAZE_POWDER
+    rarity: legendary
+    chance: 3.5
+    cooldown: 90
+    duration: 6
+    description: "Reborn in flame"
+    active: "Renewal: a burst of regeneration"
+    passives: ["Immune to fire", "Survives a lethal hit (long cooldown)"]
+    weakness: "Very long cooldowns"
+  dragon:
+    name: Dragon
+    color: "#FFD700"
+    icon: DRAGON_HEAD
+    rarity: mythical
+    chance: 3
+    cooldown: 40
+    duration: 0
+    power: 6
+    description: "Fire and destruction"
+    active: "Fire breath: burns enemies ahead and destroys webs"
+    passives: ["Immune to fire", "Scales harden at low health"]
+    weakness: "Takes 25% more damage in water or rain"

@@ -1,0 +1,12 @@
+name: RaceSMP
+version: 1.1.0
+main: me.racesmp.RaceSMP
+api-version: '1.21'
+commands:
+  race:
+    description: Race commands
+    usage: /race [select|info|list|core|ability|set|reset|reload]
+    aliases: [races]
+permissions:
+  racesmp.admin:
+    default: op
